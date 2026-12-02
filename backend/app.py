@@ -22,7 +22,6 @@ N8N_WEBHOOK_URL = "https://learnmitra-ai.app.n8n.cloud/webhook/learnmitra-activi
 
 # Send activity details to n8n
 def notify_n8n(activity_type, topic, language):
-
     try:
         requests.post(
             N8N_WEBHOOK_URL,
@@ -53,7 +52,8 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://127.0.0.1:5500",
-        "http://localhost:5500"
+        "http://localhost:5500",
+        "https://learnmitra.onrender.com"
     ],
     allow_credentials=True,
     allow_methods=["*"],
@@ -485,7 +485,7 @@ def learning_agent(request: AgentRequest):
                 detail="Agent could not identify a valid task."
             )
 
-        # Existing functions save the activity in MongoDB
+        # Existing functions save activity in MongoDB
         # and send the activity notification to n8n.
 
         return {
