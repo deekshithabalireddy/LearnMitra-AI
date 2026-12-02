@@ -15,7 +15,7 @@ async function generateQuiz() {
     try {
 
         const response = await fetch(
-            "http://127.0.0.1:8000/generate-quiz",
+            "https://learnmitra-ai-1.onrender.com/generate-quiz",
             {
                 method: "POST",
                 headers: {
