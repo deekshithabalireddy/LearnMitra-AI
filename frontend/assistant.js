@@ -15,7 +15,7 @@ async function runAgent() {
     responseOutput.innerText = "LearnMitra AI Agent is processing your request...";
 
     try {
-        const response = await fetch("https://learnmitra-ai-1.onrender.com/explain", {
+        const response = await fetch("https://learnmitra-ai-1.onrender.com/agent", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
@@ -33,6 +33,7 @@ async function runAgent() {
         }
 
         actionOutput.innerText = "Selected Task: " + data.selected_action;
+
         responseOutput.innerText =
             typeof data.response === "object"
                 ? JSON.stringify(data.response, null, 2)
