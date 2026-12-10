@@ -4,7 +4,7 @@ const totalRecords = document.getElementById("totalRecords");
 
 async function loadHistory() {
     try {
-        const response = await fetch("http://127.0.0.1:8000/history");
+        const response = await fetch("https://learnmitra-ai-1.onrender.com/history");
 
         if (!response.ok) {
             throw new Error("Unable to load learning history.");

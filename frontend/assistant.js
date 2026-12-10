@@ -15,7 +15,7 @@ async function runAgent() {
     responseOutput.innerText = "LearnMitra AI Agent is processing your request...";
 
     try {
-        const response = await fetch("http://127.0.0.1:8000/agent", {
+        const response = await fetch("https://learnmitra-ai-1.onrender.com/explain", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
